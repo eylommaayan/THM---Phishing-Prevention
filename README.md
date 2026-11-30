@@ -191,6 +191,10 @@
 
 * שאלה 2: How many packets in the capture contain the SMTP response code 220 Service ready?
 * תשובה: 19
+*
+*<img width="1856" height="365" alt="image" src="https://github.com/user-attachments/assets/76fed9a2-9b2a-42c8-b3e0-9c5527e7ffd1" />
+
+*
 * שאלה 3: One SMTP response indicates that an email was blocked by spamhaus.org. What response code did the server return?
 * תשובה: 553
 * שאלה 4: Based on the packet from the previous question, what is the full Response code: message?
