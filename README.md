@@ -202,6 +202,16 @@
 *תשובה: 553
 
 * שאלה 4: Based on the packet from the previous question, what is the full Response code: message?
-* תשובה: Requested action not taken: mailbox name not allowed (553)
-* שאלה 5: Search for response code 552. How many messages were blocked for presenting potential security issues?
-* תשובה: 6
+* תשובה:
+*
+<img width="1858" height="246" alt="image" src="https://github.com/user-attachments/assets/483f6c50-7f77-4798-b135-40195761af5c" />
+
+* Requested action not taken: mailbox name not allowed (553)
+* שאלה 5: Sear
+*<img width="1800" height="259" alt="image" src="https://github.com/user-attachments/assets/13a246dd-4dde-42f2-a8d8-fe5465691ef6" />
+
+* ch for response code 552. How many messages were blocked for presenting potential security issues?
+* תשובה:
+*
+* 6
+![Uploading image.png…]()
