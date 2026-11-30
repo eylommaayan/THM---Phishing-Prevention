@@ -194,9 +194,13 @@
 *
 *<img width="1856" height="365" alt="image" src="https://github.com/user-attachments/assets/76fed9a2-9b2a-42c8-b3e0-9c5527e7ffd1" />
 
-*
+*כדי להגיע לתשובה, הרצנו ב-Wireshark את המסנן `frame contains "spamhaus"` ואיתרנו את החבילה הבודדת שנחסמה על ידי רשימת החסימה (חבילה מספר 156). מתוך עמודת ה-Info ופירוט השכבה של פרוטוקול ה-SMTP בחלונית פרטי החבילה (תחת השדה Response), זיהינו שקוד התגובה שהשרת החזיר הוא **553**, ומתחתיו בשורת ה-Response code חילצנו את הודעת הדחייה המלאה: **Requested action not taken: mailbox name not allowed (553)**.
+
+<img width="1750" height="443" alt="image" src="https://github.com/user-attachments/assets/70e5bedb-6bb1-4a98-9f7d-2b69999d24c3" />
+
 * שאלה 3: One SMTP response indicates that an email was blocked by spamhaus.org. What response code did the server return?
-* תשובה: 553
+*תשובה: 553
+
 * שאלה 4: Based on the packet from the previous question, what is the full Response code: message?
 * תשובה: Requested action not taken: mailbox name not allowed (553)
 * שאלה 5: Search for response code 552. How many messages were blocked for presenting potential security issues?
